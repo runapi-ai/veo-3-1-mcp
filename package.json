@@ -1,7 +1,7 @@
 {
   "name": "@runapi.ai/veo-3-1-mcp",
-  "version": "0.1.0",
-  "description": "RunAPI MCP server for one model line: create tasks, poll status, and check pricing with one API key.",
+  "version": "0.1.1",
+  "description": "Veo 3.1 MCP server for RunAPI — create Veo 3.1 AI tasks (extend video, text to video, upscale video), poll status, and check pricing across 2 models with one API key.",
   "type": "module",
   "main": "dist/src/index.js",
   "bin": {
@@ -27,7 +27,17 @@
     "runapi",
     "mcp",
     "model-context-protocol",
-    "ai"
+    "ai",
+    "veo-3-1",
+    "veo-3-1-mcp",
+    "veo-3-1-ai",
+    "veo-3-1-api",
+    "video-generation",
+    "ai-video",
+    "ai-upscaling",
+    "extend-video",
+    "text-to-video",
+    "upscale-video"
   ],
   "author": "RunAPI",
   "license": "Apache-2.0",
