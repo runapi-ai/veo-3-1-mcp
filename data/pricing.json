@@ -1,0 +1,23 @@
+{
+  "endpoints": {
+    "veo-3.1/text_to_video": {
+      "unit_price_cents": 250
+    },
+    "veo-3.1-fast/text_to_video": {
+      "unit_price_cents": 60
+    },
+    "_/extend_video": {
+      "unit_price_cents": 60
+    },
+    "_/upscale_video": {
+      "unit_price_cents": 120,
+      "billing_config": {
+        "key": "output_resolution",
+        "overrides": {
+          "1080p": 5,
+          "4k": 120
+        }
+      }
+    }
+  }
+}

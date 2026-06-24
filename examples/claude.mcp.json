@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "veo-3-1": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@runapi.ai/veo-3-1-mcp"
+      ],
+      "env": {
+        "RUNAPI_API_KEY": "${RUNAPI_API_KEY}"
+      }
+    }
+  }
+}

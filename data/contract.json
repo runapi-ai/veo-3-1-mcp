@@ -1,0 +1,97 @@
+{
+  "catalog_models": [
+    "veo-3.1",
+    "veo-3.1-fast"
+  ],
+  "actions": {
+    "veo-3-1/extend-video": {
+      "model": "Veo 3.1",
+      "endpoint": "extend_video",
+      "models": [],
+      "fields_by_model": {
+        "_": {
+          "source_task_id": {
+            "required": true
+          }
+        }
+      }
+    },
+    "veo-3-1/text-to-video": {
+      "model": "Veo 3.1",
+      "endpoint": "text_to_video",
+      "models": [
+        "veo-3.1",
+        "veo-3.1-fast"
+      ],
+      "fields_by_model": {
+        "veo-3.1": {
+          "input_mode": {
+            "enum": [
+              "text",
+              "first_and_last_frames",
+              "reference"
+            ]
+          },
+          "aspect_ratio": {
+            "enum": [
+              "16:9",
+              "9:16",
+              "auto"
+            ]
+          },
+          "duration_seconds": {
+            "enum": [
+              4,
+              6,
+              8
+            ]
+          },
+          "last_frame_image_url": {},
+          "reference_image_urls": {},
+          "first_frame_image_url": {}
+        },
+        "veo-3.1-fast": {
+          "input_mode": {
+            "enum": [
+              "text",
+              "first_and_last_frames",
+              "reference"
+            ]
+          },
+          "aspect_ratio": {
+            "enum": [
+              "16:9",
+              "9:16",
+              "auto"
+            ]
+          },
+          "duration_seconds": {
+            "enum": [
+              4,
+              6,
+              8
+            ]
+          },
+          "last_frame_image_url": {},
+          "reference_image_urls": {},
+          "first_frame_image_url": {}
+        }
+      }
+    },
+    "veo-3-1/upscale-video": {
+      "model": "Veo 3.1",
+      "endpoint": "upscale_video",
+      "models": [],
+      "fields_by_model": {
+        "_": {
+          "output_resolution": {
+            "enum": [
+              "1080p",
+              "4k"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
