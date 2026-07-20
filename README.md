@@ -1,7 +1,7 @@
 <h1 align="center">RunAPI Veo 3.1 MCP Server</h1>
 
 <p align="center">
-  <strong>Veo 3.1 API access for AI agents: create video generation tasks, poll results, and check pricing through one focused MCP server.</strong>
+  <strong>Veo 3.1 API access for AI agents: run video generation operations, poll asynchronous results, and check pricing through one focused MCP server.</strong>
 </p>
 
 <p align="center">

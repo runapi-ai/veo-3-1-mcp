@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.7](https://github.com/runapi-ai/veo-3-1-mcp/releases/tag/v0.1.7) - 2026-07-20
+
+### Fixed
+- Require reference-mode requests to contain between one and three images.
+
+
 ## [v0.1.6](https://github.com/runapi-ai/veo-3-1-mcp/releases/tag/v0.1.6) - 2026-07-08
 
 ### Fixed

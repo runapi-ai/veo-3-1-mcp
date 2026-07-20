@@ -7,11 +7,25 @@
     "veo-3-1/extend-video": {
       "model": "Veo 3.1",
       "endpoint": "extend_video",
+      "task_type": "asynchronous",
       "models": [],
       "fields_by_model": {
         "_": {
           "source_task_id": {
+            "type": "string",
             "required": true
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "seeds": {
+            "type": "integer"
+          },
+          "watermark": {
+            "type": "string"
+          },
+          "callback_url": {
+            "type": "string"
           }
         }
       }
@@ -19,13 +33,21 @@
     "veo-3-1/text-to-video": {
       "model": "Veo 3.1",
       "endpoint": "text_to_video",
+      "task_type": "asynchronous",
       "models": [
         "veo-3.1",
         "veo-3.1-fast"
       ],
       "fields_by_model": {
         "veo-3.1": {
+          "prompt": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
           "input_mode": {
+            "type": "string",
             "enum": [
               "text",
               "first_and_last_frames",
@@ -33,6 +55,7 @@
             ]
           },
           "aspect_ratio": {
+            "type": "string",
             "enum": [
               "16:9",
               "9:16",
@@ -40,18 +63,46 @@
             ]
           },
           "duration_seconds": {
+            "type": "integer",
             "enum": [
               4,
               6,
               8
             ]
           },
-          "last_frame_image_url": {},
-          "reference_image_urls": {},
-          "first_frame_image_url": {}
+          "seeds": {
+            "type": "integer"
+          },
+          "callback_url": {
+            "type": "string"
+          },
+          "enable_translation": {
+            "type": "boolean"
+          },
+          "watermark": {
+            "type": "string"
+          },
+          "first_frame_image_url": {
+            "type": "string"
+          },
+          "last_frame_image_url": {
+            "type": "string"
+          },
+          "reference_image_urls": {
+            "type": "array",
+            "max_items": 3,
+            "min_items": 1
+          }
         },
         "veo-3.1-fast": {
+          "prompt": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
           "input_mode": {
+            "type": "string",
             "enum": [
               "text",
               "first_and_last_frames",
@@ -59,6 +110,7 @@
             ]
           },
           "aspect_ratio": {
+            "type": "string",
             "enum": [
               "16:9",
               "9:16",
@@ -66,29 +118,61 @@
             ]
           },
           "duration_seconds": {
+            "type": "integer",
             "enum": [
               4,
               6,
               8
             ]
           },
-          "last_frame_image_url": {},
-          "reference_image_urls": {},
-          "first_frame_image_url": {}
+          "seeds": {
+            "type": "integer"
+          },
+          "callback_url": {
+            "type": "string"
+          },
+          "enable_translation": {
+            "type": "boolean"
+          },
+          "watermark": {
+            "type": "string"
+          },
+          "first_frame_image_url": {
+            "type": "string"
+          },
+          "last_frame_image_url": {
+            "type": "string"
+          },
+          "reference_image_urls": {
+            "type": "array",
+            "max_items": 3,
+            "min_items": 1
+          }
         }
       }
     },
     "veo-3-1/upscale-video": {
       "model": "Veo 3.1",
       "endpoint": "upscale_video",
+      "task_type": "asynchronous",
       "models": [],
       "fields_by_model": {
         "_": {
+          "source_task_id": {
+            "type": "string"
+          },
           "output_resolution": {
+            "type": "string",
             "enum": [
               "1080p",
               "4k"
             ]
+          },
+          "index": {
+            "type": "integer"
+          },
+          "callback_url": {
+            "type": "string"
           }
         }
       }
