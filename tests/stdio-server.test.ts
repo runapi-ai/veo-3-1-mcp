@@ -61,7 +61,7 @@ describe("veo-3-1 stdio MCP server", () => {
 
     // Every advertised model must price without naming an endpoint, even one
     // that only lives on a non-primary endpoint of a multi-endpoint line.
-    for (const model of ["veo-3.1","veo-3.1-fast"]) {
+    for (const model of ["veo-3.1","veo-3.1-fast","veo-3.1-lite"]) {
       const priced = await client.callTool({ name: "check_pricing", arguments: { model } });
       const pricedContent = priced.content?.[0];
       if (!pricedContent || pricedContent.type !== "text") {
@@ -82,5 +82,7 @@ describe("veo-3-1 stdio MCP server", () => {
       const parsed = JSON.parse(spreadContent.text) as { endpoints?: { action: string }[] };
       expect(parsed.endpoints?.map((entry) => entry.action).sort(), `check_pricing should price ${model} on every endpoint`).toEqual([...actions].sort());
     }
+
+
   });
 });

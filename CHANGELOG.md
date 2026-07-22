@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.1.8](https://github.com/runapi-ai/veo-3-1-mcp/releases/tag/v0.1.8) - 2026-07-22
+
+### Added
+- Add Veo 3.1 Lite text, first and last frame, and reference generation support.
+
+### Changed
+- Document source-derived Quality and Fast video extension behavior.
+
+
 ## [v0.1.7](https://github.com/runapi-ai/veo-3-1-mcp/releases/tag/v0.1.7) - 2026-07-20
 
 ### Fixed

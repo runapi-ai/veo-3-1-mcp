@@ -1,7 +1,8 @@
 {
   "catalog_models": [
     "veo-3.1",
-    "veo-3.1-fast"
+    "veo-3.1-fast",
+    "veo-3.1-lite"
   ],
   "actions": {
     "veo-3-1/extend-video": {
@@ -36,7 +37,39 @@
       "task_type": "asynchronous",
       "models": [
         "veo-3.1",
-        "veo-3.1-fast"
+        "veo-3.1-fast",
+        "veo-3.1-lite"
+      ],
+      "rules": [
+        {
+          "when": {
+            "model": "veo-3.1-lite"
+          },
+          "forbidden": [
+            "seeds",
+            "output_resolution"
+          ]
+        },
+        {
+          "when": {
+            "model": "veo-3.1-lite",
+            "input_mode": "reference",
+            "duration_seconds": 4
+          },
+          "forbidden": [
+            "duration_seconds"
+          ]
+        },
+        {
+          "when": {
+            "model": "veo-3.1-lite",
+            "input_mode": "reference",
+            "duration_seconds": 6
+          },
+          "forbidden": [
+            "duration_seconds"
+          ]
+        }
       ],
       "fields_by_model": {
         "veo-3.1": {
@@ -115,6 +148,61 @@
               "16:9",
               "9:16",
               "auto"
+            ]
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "enum": [
+              4,
+              6,
+              8
+            ]
+          },
+          "seeds": {
+            "type": "integer"
+          },
+          "callback_url": {
+            "type": "string"
+          },
+          "enable_translation": {
+            "type": "boolean"
+          },
+          "watermark": {
+            "type": "string"
+          },
+          "first_frame_image_url": {
+            "type": "string"
+          },
+          "last_frame_image_url": {
+            "type": "string"
+          },
+          "reference_image_urls": {
+            "type": "array",
+            "max_items": 3,
+            "min_items": 1
+          }
+        },
+        "veo-3.1-lite": {
+          "prompt": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "input_mode": {
+            "type": "string",
+            "enum": [
+              "text",
+              "first_and_last_frames",
+              "reference"
+            ],
+            "default": "text"
+          },
+          "aspect_ratio": {
+            "type": "string",
+            "enum": [
+              "16:9",
+              "9:16"
             ]
           },
           "duration_seconds": {

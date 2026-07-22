@@ -6,8 +6,18 @@
     "veo-3.1-fast/text_to_video": {
       "unit_price_cents": 60
     },
+    "veo-3.1-lite/text_to_video": {
+      "unit_price_cents": 30
+    },
     "_/extend_video": {
-      "unit_price_cents": 60
+      "unit_price_cents": 250,
+      "billing_config": {
+        "key": "source_model",
+        "overrides": {
+          "veo-3.1": 250,
+          "veo-3.1-fast": 60
+        }
+      }
     },
     "_/upscale_video": {
       "unit_price_cents": 120,

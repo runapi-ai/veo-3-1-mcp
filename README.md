@@ -13,7 +13,7 @@
   <a href="https://github.com/runapi-ai/veo-3-1-mcp"><img src="https://img.shields.io/badge/GitHub-runapi--ai%2Fveo--3--1--mcp-24292f?style=flat-square" alt="GitHub repository"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square" alt="Apache-2.0 license"></a>
   <img src="https://img.shields.io/badge/Type-MCP_Server-blue?style=flat-square" alt="MCP Server">
-  <img src="https://img.shields.io/badge/Models-2-16a34a?style=flat-square" alt="2 models">
+  <img src="https://img.shields.io/badge/Models-3-16a34a?style=flat-square" alt="3 models">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 ## Why This Package?
 
 `@runapi.ai/veo-3-1-mcp` is a focused Model Context Protocol server for the **Veo 3.1** model line on RunAPI.
-It gives MCP-compatible assistants direct access to 3 endpoints and 2 model variants without loading the full RunAPI catalog.
+It gives MCP-compatible assistants direct access to 3 endpoints and 3 model variants without loading the full RunAPI catalog.
 
 Use this per-model server when an agent should stay scoped to Veo 3.1. Use [`@runapi.ai/mcp`](https://github.com/runapi-ai/mcp) when one assistant should discover every RunAPI model line.
 
@@ -84,12 +84,12 @@ Ready-made examples are in [`examples/`](examples/) for Claude, Cursor, Windsurf
 
 ## Models
 
-Veo 3.1 covers 2 model variants across 3 endpoints. Each tool accepts the models listed for it:
+Veo 3.1 covers 3 model variants across 3 endpoints. Each tool accepts the models listed for it:
 
 | Tool | Models |
 |---|---|
 | `extend_video` | _no model parameter_ |
-| `text_to_video` | `veo-3.1`, `veo-3.1-fast` |
+| `text_to_video` | `veo-3.1`, `veo-3.1-fast`, `veo-3.1-lite` |
 | `upscale_video` | _no model parameter_ |
 
 Model availability can change between releases. Use `check_pricing` or the [Veo 3.1 model page](https://runapi.ai/models/veo-3.1) for the current catalog view.
