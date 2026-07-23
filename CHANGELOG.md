@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.9](https://github.com/runapi-ai/veo-3-1-mcp/releases/tag/v0.1.9) - 2026-07-23
+
+### Changed
+- Refresh the generated pricing snapshot with the reviewed video generation prices.
+
+
 ## [v0.1.8](https://github.com/runapi-ai/veo-3-1-mcp/releases/tag/v0.1.8) - 2026-07-22
 
 ### Added
