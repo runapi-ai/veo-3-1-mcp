@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.10](https://github.com/runapi-ai/veo-3-1-mcp/releases/tag/v0.1.10) - 2026-07-31
+
+### Changed
+- Resolve MCP prices from the RunAPI Price Schedule API instead of embedded package data.
+
+
 ## [v0.1.9](https://github.com/runapi-ai/veo-3-1-mcp/releases/tag/v0.1.9) - 2026-07-23
 
 ### Changed
