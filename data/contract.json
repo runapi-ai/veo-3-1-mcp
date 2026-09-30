@@ -40,37 +40,6 @@
         "veo-3.1-fast",
         "veo-3.1-lite"
       ],
-      "rules": [
-        {
-          "when": {
-            "model": "veo-3.1-lite"
-          },
-          "forbidden": [
-            "seeds",
-            "output_resolution"
-          ]
-        },
-        {
-          "when": {
-            "model": "veo-3.1-lite",
-            "input_mode": "reference",
-            "duration_seconds": 4
-          },
-          "forbidden": [
-            "duration_seconds"
-          ]
-        },
-        {
-          "when": {
-            "model": "veo-3.1-lite",
-            "input_mode": "reference",
-            "duration_seconds": 6
-          },
-          "forbidden": [
-            "duration_seconds"
-          ]
-        }
-      ],
       "fields_by_model": {
         "veo-3.1": {
           "prompt": {
@@ -254,7 +223,8 @@
             "enum": [
               "1080p",
               "4k"
-            ]
+            ],
+            "default": "1080p"
           },
           "index": {
             "type": "integer"
